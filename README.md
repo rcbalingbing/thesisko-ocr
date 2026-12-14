@@ -12,3 +12,15 @@ This OCR tool is built to support the data collection process of a thesis. It is
 | [pytesseract](https://pypi.org/project/pytesseract/) | Python wrapper for Tesseract OCR engine |
 | [Numpy](https://numpy.org/) | Array handling for image data |
 | [Streamlit](https://streamlit.io/) | Web interface |
+
+## Getting Started
+Before you do anything, read both guides:
+- [INSTALLATION](./INSTALLATION.md): how to setup the project on your machine
+- [CONTRIBUTING](./CONTRIBUTING.md): how to submit your changes
+
+Follow them in this exact order. Do not skip ahead or start the next step until the current one is finished.
+| Order | Do this | Where |  
+| ---- | ---- | ---- |
+| 1 | Fork the repository and clone your fork | [CONTRIBUTING, Step 1](./CONTRIBUTING.md)
+| 2 | Install Tesseract, create the virtual environment, install dependencies, and verify | [INSTALLATION, Step 2 to 6](./INSTALLATION.md)
+| 3 | Sync, and contribute | [CONTRIBUTING. Steps 2 to 7](./CONTRIBUTING.md)
