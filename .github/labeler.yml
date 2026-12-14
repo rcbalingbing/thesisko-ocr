@@ -1,0 +1,23 @@
+
+feature:
+  - head-branch: ['^feature/']
+
+bug:
+  - head-branch: ['^fix/']
+
+documentation:
+  - head-branch: ['^docs/']
+  - changed-files:
+      - any-glob-to-any-file: ['**/*.md']
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file: ['requirements.txt']
+
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ['tests/**']
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**']
