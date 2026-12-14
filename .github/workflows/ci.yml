@@ -1,0 +1,33 @@
+
+name: CodeIntegration
+
+on:
+    pull_request:
+        branches: [main]
+    push:
+        branches: [main]
+
+jobs:
+    test:
+        name: tests
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out code
+              uses: actions/checkout@v4
+
+            - name: Set up Python
+              uses: actions/setup-python@v5
+              with:
+                python-version: "3.12"
+                cache: pip
+
+            - name: Install Tesseract OCR and system libraries
+              run: |
+                sudo apt-get update
+                sudo apt-get install -y tesseract-ocr libgl1
+
+            - name: Install Python dependencies
+              run: pip install -r requirements.txt pytest
+
+            - name: Run tests
+              run: pytest
