@@ -49,7 +49,8 @@ def test_lines_come_out_in_reading_order():
 def test_lines_are_separated_by_newlines():
     page = makePageWithLines(["Hello", "World"])
     text = readTextLayer(page)
-    assert "Hello\nWorld" in text
+    non_empty_lines = [line for line in text.splitlines() if line.strip()]
+    assert non_empty_lines == ["Hello", "World"]
 
 def test_reading_order_holds_even_if_inserted_out_of_order():
     document = fitz.open()
